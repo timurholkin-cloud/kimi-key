@@ -1,1 +1,1 @@
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILOVicN+7MR14eavxN41r+9KOuios+pr3cKIObVgHNDB kimi-recovery-2026-11-28
+used 2026-11-28, key already deployed; file cleared
